@@ -1,4 +1,4 @@
-# Using an IDE
+# Introduction
 Even if there is a description on [Sourceforge](https://sourceforge.net/p/javapospostest2/wiki/Import%20POSTest2%20into%20your%20IDE/) how to use Eclipse, IntelliJ or Betbeans, this is not the whole truth.
 The descriptions are old and some things may be different today because JavaFX is no longer part of the latest JDK versions. However, here is an update for using it with IntelliJ.
 
